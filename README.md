@@ -117,21 +117,21 @@
 
 <table align="center">
   <tr>
-    <td align="center" valign="top">
+    <td align="center" valign="top" width="25%">
       <img src="./azure-ai-apps.jpg" width="190" alt="Azure AI 103" /><br />
       <b>Azure AI-103 Associate</b>
     </td>
-    <td align="center" valign="top">
+    <td align="center" valign="top" width="25%">
       <img src="./gssoc-2026.png" width="190" alt="GSSoC 2026" /><br />
       <b>GSSoC 2026</b>
     </td>
-    <td align="center" valign="top">
+    <td align="center" valign="top" width="25%">
       <img src="./build-and-beyond.jpg" width="190" alt="Build & Beyond" /><br />
       <b>Build &amp; Beyond</b><br />
       <sub>Runner-Up</sub>
     </td>
-    <td align="center" valign="top">
-      <img src="data-science-hackathon.jpg" alt="Deep Data 3.0 Hackathon" /><br />
+    <td align="center" valign="top" width="25%">
+      <img src="./data-science-hackathon.jpg" width="190" alt="Deep Data 3.0 Hackathon" /><br />
       <b>Deep Data 3.0</b><br />
       <sub>3rd Position</sub>
     </td>
