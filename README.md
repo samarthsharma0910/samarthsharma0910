@@ -1,7 +1,10 @@
 <h1 align="center">Hi, I'm Samarth Sharma 👋</h1>
 
 <p align="center">
-  <b>Full Stack Developer · B.Tech CSE Student · Open Source Contributor</b>
+  <b>Full Stack Developer · B.Tech CSE Student · Open Source Contributor</b><br>
+  <a href="https://samarthsharma-porfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Samarth%20Sharma-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="My Portfolio">
+  </a>
 </p>
 
 <p align="center">
@@ -61,6 +64,18 @@
   <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Database" />
 </p>
 
+**Data Analysis**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pandas,numpy,seaborn,matplotlib" alt="Data Analysis" />
+</p>
+
+**Machine Learning**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn" alt="Machine Learning" />
+</p>
+
 **Tools**
 
 <p>
@@ -75,6 +90,17 @@
 
 - 🚀 **GSSoC 2026 Contributor** — Open Source Track
 - 🥈 **Hackathon Runner-Up** — *Build & Beyond* @ Tech Nexus, KRMU
+
+## 🏆 Certifications
+<p align="center">
+  <img src="./azure-ai-apps.jpg" alt="Azure AI Associate" />
+  <img src="./gssoc-2026.png" alt="GSSoC 2026" />
+  <img src="./build-and-beyond.jpg" alt="Build & Beyond" />
+  <img src="https://img.shields.io/badge/Deep data 3.0 hackathon-4A90E2?style=for-the-badge&logo=google-drive&logoColor=white" alt="Data Science Hackathon" />
+</p>
+<p align="center">
+  <i>Certificates from my portfolio at <a href="https://samarthsharma-porfolio.vercel.app/">https://samarthsharma-porfolio.vercel.app/</a></i>
+</p>
 
 ---
 
