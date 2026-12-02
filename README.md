@@ -118,8 +118,8 @@
 <table align="center">
   <tr>
     <td align="center" valign="top">
-      <img src="./azure-ai-apps.jpg" width="190" alt="Azure AI Associate" /><br />
-      <b>Azure AI Associate</b>
+      <img src="./azure-ai-apps.jpg" width="190" alt="Azure AI 103" /><br />
+      <b>Azure AI-103 Associate</b>
     </td>
     <td align="center" valign="top">
       <img src="./gssoc-2026.png" width="190" alt="GSSoC 2026" /><br />
@@ -131,7 +131,7 @@
       <sub>Runner-Up</sub>
     </td>
     <td align="center" valign="top">
-      <img src="https://img.shields.io/badge/Deep%20Data%203.0%20Hackathon-4A90E2?style=for-the-badge&logo=google-drive&logoColor=white" alt="Deep Data 3.0 Hackathon" /><br />
+      <img src="data-science-hackathon.jpg" alt="Deep Data 3.0 Hackathon" /><br />
       <b>Deep Data 3.0</b><br />
       <sub>3rd Position</sub>
     </td>
@@ -143,11 +143,6 @@
 </p>
 
 <h3 align="center">GITHUB STATS</h3>
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=samarthsharma0910&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00e676&icon_color=00e676&text_color=c9d1d9" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarthsharma0910&layout=compact&hide_border=true&bg_color=0d1117&title_color=00e676&text_color=c9d1d9" alt="Top Languages" />
-</p>
 
 <p align="center">
   <img width="400" src="https://streak-stats.demolab.com?user=samarthsharma0910&hide_border=true&background=0d1117&ring=00e676&fire=00e676&currStreakLabel=00e676&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
